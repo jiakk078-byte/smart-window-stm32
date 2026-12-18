@@ -1,0 +1,32 @@
+# Keil MDK build artifacts
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.htm
+*.dep
+*.build_log.htm
+*.bak
+*.uvguix.*
+*.rar
+*.zip
+*.mp4
+
+# Keil / J-Link user files
+firmware/Project_C8/MDK-ARM/JLinkLog.txt
+firmware/Project_C8/MDK-ARM/JLinkSettings.ini
+
+# Build output directory: keep only the prebuilt HEX
+firmware/Project_C8/MDK-ARM/Project_C8/*
+!firmware/Project_C8/MDK-ARM/Project_C8/Project_C8.hex
+
+# Proteus temporary workspaces and backups
+*.workspace
+**/Project Backups/
+
+# Office lock files and OS files
+~$*
+Thumbs.db
+.DS_Store
